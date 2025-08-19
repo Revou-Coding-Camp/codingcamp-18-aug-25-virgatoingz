@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List App</h1>
+            <p class="description">Kelola tugas harian Anda dengan mudah</p>
+        </header>
+
+        <section class="input-section">
+            <h2>Tambah Tugas Baru</h2>
+            <form id="todo-form">
+                <div class="form-group">
+                    <label for="todo-input">Apa yang perlu dilakukan?</label>
+                    <input type="text" id="todo-input" placeholder="Masukkan tugas Anda di sini...">
+                    <div class="error-message" id="todo-error">Tugas tidak boleh kosong</div>
+                </div>
+                <div class="form-group">
+                    <label for="date-input">Tanggal Jatuh Tempo</label>
+                    <input type="date" id="date-input">
+                    <div class="error-message" id="date-error">Tanggal tidak valid</div>
+                </div>
+                <button type="submit">Tambah Tugas</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <div class="filter-section">
+                <h2>Daftar Tugas</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="active">Aktif</button>
+                    <button class="filter-btn" data-filter="completed">Selesai</button>
+                </div>
+            </div>
+            
+            <ul class="task-list" id="todo-list">
+                <li class="empty-state">Tidak ada tugas. Tambahkan tugas baru!</li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
